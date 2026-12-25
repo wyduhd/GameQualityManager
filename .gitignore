@@ -1,0 +1,11 @@
+.DS_Store
+~$*
+.~lock.*#
+
+# Local drafts, render previews and per-run artifacts
+/output/
+/outputs/
+/tmp/
+/runs/
+.env
+.env.local
