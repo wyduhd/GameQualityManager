@@ -7,7 +7,64 @@
 - **[AI 辅助手游测试工作手册](docs/mobile-qa/README.md)** 适合主 QA 选择第一个试点。先从需求、配置或日志中选一项，只读分析，人工复核。
 - **[游戏视觉智能体](docs/game-qa-agent.md)** 适合已有稳定账号、设备控制和业务断言的团队。验证界面变化时能否完成任务，独立检查最终业务结果。
 
-**v0.2.0** 新增三个最小可行方案、十二周路线、modl.ai 技术对照和可复用模板。[v0.1.0](https://github.com/wyduhd/GameQualityManager/tree/v0.1.0) 保留视觉智能体专题。仓库提供研究与试点设计，未包含可执行智能体、模型权重或项目实测结果。
+仓库提供研究与试点设计，未包含可执行智能体、模型权重或项目实测结果。
+
+## 版本记录
+
+点击版本查看当时的仓库，点击提交查看差异。下方可逐版展开文件清单。[查看版本规则与自动更新说明](docs/versioning.md)
+
+<!-- versions:start -->
+
+**当前版本 [v0.2.0](https://github.com/wyduhd/GameQualityManager/tree/v0.2.0)**
+
+| 版本 | 提交 | 提交日期 | 时间（UTC+8） | 变更主题 |
+| --- | --- | --- | --- | --- |
+| [**v0.2.0**](https://github.com/wyduhd/GameQualityManager/tree/v0.2.0) | [`493382b`](https://github.com/wyduhd/GameQualityManager/commit/493382b4cd153029ad3db5fa07b66194caf1446a) | 2026-12-25 | 16:27:57 | AI 辅助手游测试方法、三个 MVP 与 modl.ai |
+| [**v0.1.0**](https://github.com/wyduhd/GameQualityManager/tree/v0.1.0) | [`50f4f16`](https://github.com/wyduhd/GameQualityManager/commit/50f4f16eaa55baa3b74f8515cea037567076d50a) | 2026-12-25 | 16:14:54 | 腾讯 Turing Lab 游戏视觉智能体 |
+| [**v0.0.1**](https://github.com/wyduhd/GameQualityManager/tree/v0.0.1) | [`d68755c`](https://github.com/wyduhd/GameQualityManager/commit/d68755c40d7c8eaf83693f56018da4b7fd7adaf8) | 2026-12-25 | 16:11:24 | 建立游戏测试技术研究仓库 |
+
+### 各版本变更清单
+
+<details open>
+<summary><strong>v0.2.0</strong>　AI 辅助手游测试方法、三个 MVP 与 modl.ai</summary>
+
+| 文档或文件 | 操作 | 核心内容 |
+| --- | --- | --- |
+| [AI 辅助手游测试工作手册](https://github.com/wyduhd/GameQualityManager/blob/493382b4cd153029ad3db5fa07b66194caf1446a/docs/mobile-qa/README.md) | 新增 | 主 QA 工作方法、十二周实施路线、权限分级和推广条件。 |
+| [需求测试点助手](https://github.com/wyduhd/GameQualityManager/blob/493382b4cd153029ad3db5fa07b66194caf1446a/docs/mobile-qa/requirements.md) | 新增 | 从需求中提取风险，保留来源，明确审核和验收口径。 |
+| [配置表检查助手](https://github.com/wyduhd/GameQualityManager/blob/493382b4cd153029ad3db5fa07b66194caf1446a/docs/mobile-qa/config.md) | 新增 | 覆盖字段、跨表引用、业务规则和 AI 语义一致性检查。 |
+| [日志聚类与版本风险日报](https://github.com/wyduhd/GameQualityManager/blob/493382b4cd153029ad3db5fa07b66194caf1446a/docs/mobile-qa/logs.md) | 新增 | 归并重复异常、关联历史缺陷，按受影响会话比较版本风险。 |
+| [modl.ai 技术拆解](https://github.com/wyduhd/GameQualityManager/blob/493382b4cd153029ad3db5fa07b66194caf1446a/docs/mobile-qa/modl-ai.md) | 新增 | 对比视觉黑盒、引擎灰盒和实时行为模型，列出自研及采购验收要点。 |
+| [版本风险日报模板](https://github.com/wyduhd/GameQualityManager/blob/493382b4cd153029ad3db5fa07b66194caf1446a/templates/risk-daily.md) | 新增 | 提供数据对账、异常趋势、灰度观察和回滚条件的填写表格。 |
+| [技术文章评审模板](https://github.com/wyduhd/GameQualityManager/blob/493382b4cd153029ad3db5fa07b66194caf1446a/templates/research-review.md) | 新增 | 用八个问题评估技术证据、试点成本和适用范围。 |
+| [项目首页](https://github.com/wyduhd/GameQualityManager/blob/493382b4cd153029ad3db5fa07b66194caf1446a/README.md) | 更新 | 整合手游 QA 和游戏视觉智能体两条阅读路线。 |
+
+</details>
+
+<details>
+<summary><strong>v0.1.0</strong>　腾讯 Turing Lab 游戏视觉智能体</summary>
+
+| 文档或文件 | 操作 | 核心内容 |
+| --- | --- | --- |
+| [游戏视觉智能体与 QA 落地方案](https://github.com/wyduhd/GameQualityManager/blob/50f4f16eaa55baa3b74f8515cea037567076d50a/docs/game-qa-agent.md) | 新增 | 拆解任务编排、视觉决策、动作控制和独立业务断言，给出活动领奖回归的四周试点方案。 |
+| [技术评审稿（PDF）](https://github.com/wyduhd/GameQualityManager/blob/50f4f16eaa55baa3b74f8515cea037567076d50a/docs/game-qa-agent.pdf) | 新增 | 用七页说明架构、人员投入、导航与战斗研究、验收和推广条件。 |
+| [登录冒烟试点手册](https://github.com/wyduhd/GameQualityManager/blob/50f4f16eaa55baa3b74f8515cea037567076d50a/docs/login-pilot.md) | 新增 | 定义设备准备、登录状态、异常归因和人工接管流程。 |
+| [试点评估表（Excel）](https://github.com/wyduhd/GameQualityManager/blob/50f4f16eaa55baa3b74f8515cea037567076d50a/templates/qa-pilot.xlsx) | 新增 | 分开统计历史回放与现场试点，计算问题检出率、告警准确率和净节省工时。 |
+| [项目首页](https://github.com/wyduhd/GameQualityManager/blob/50f4f16eaa55baa3b74f8515cea037567076d50a/README.md) | 更新 | 加入技术架构图、资料索引和原脚本对照方法。 |
+| [本地文件忽略规则](https://github.com/wyduhd/GameQualityManager/blob/50f4f16eaa55baa3b74f8515cea037567076d50a/.gitignore) | 新增 | 排除临时产物、运行记录和本地环境配置。 |
+
+</details>
+
+<details>
+<summary><strong>v0.0.1</strong>　建立游戏测试技术研究仓库</summary>
+
+| 文档或文件 | 操作 | 核心内容 |
+| --- | --- | --- |
+| [项目简介](https://github.com/wyduhd/GameQualityManager/blob/d68755c40d7c8eaf83693f56018da4b7fd7adaf8/README.md) | 新增 | 说明仓库用于研究、建立和推广游戏测试技术。 |
+
+</details>
+
+<!-- versions:end -->
 
 ## 阅读与使用
 

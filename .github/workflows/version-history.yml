@@ -1,0 +1,28 @@
+name: 更新 README 版本记录
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-version-history-main
+  cancel-in-progress: false
+
+jobs:
+  history:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: 验证版本规则与 Markdown 输出
+        run: python3 -m unittest discover -s tests -p 'test_version_history.py'
+      - name: 逐条登记变更并同步版本标签
+        run: python3 scripts/version_history.py --publish

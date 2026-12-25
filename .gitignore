@@ -9,3 +9,6 @@
 /runs/
 .env
 .env.local
+
+# Python tests
+__pycache__/
