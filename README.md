@@ -15,10 +15,11 @@
 
 <!-- versions:start -->
 
-**当前版本 [v0.2.0](https://github.com/wyduhd/GameQualityManager/tree/v0.2.0)**
+**当前版本 [v0.3.0](https://github.com/wyduhd/GameQualityManager/tree/v0.3.0)**
 
 | 版本 | 提交 | 提交日期 | 时间（UTC+8） | 变更主题 |
 | --- | --- | --- | --- | --- |
+| [**v0.3.0**](https://github.com/wyduhd/GameQualityManager/tree/v0.3.0) | [`4be522c`](https://github.com/wyduhd/GameQualityManager/commit/4be522c990529341949d7d02f925a26dfb938668) | 2026-12-25 | 16:38:06 | 自动递增三段版本号并生成可折叠变更清单 |
 | [**v0.2.0**](https://github.com/wyduhd/GameQualityManager/tree/v0.2.0) | [`493382b`](https://github.com/wyduhd/GameQualityManager/commit/493382b4cd153029ad3db5fa07b66194caf1446a) | 2026-12-25 | 16:27:57 | AI 辅助手游测试方法、三个 MVP 与 modl.ai |
 | [**v0.1.0**](https://github.com/wyduhd/GameQualityManager/tree/v0.1.0) | [`50f4f16`](https://github.com/wyduhd/GameQualityManager/commit/50f4f16eaa55baa3b74f8515cea037567076d50a) | 2026-12-25 | 16:14:54 | 腾讯 Turing Lab 游戏视觉智能体 |
 | [**v0.0.1**](https://github.com/wyduhd/GameQualityManager/tree/v0.0.1) | [`d68755c`](https://github.com/wyduhd/GameQualityManager/commit/d68755c40d7c8eaf83693f56018da4b7fd7adaf8) | 2026-12-25 | 16:11:24 | 建立游戏测试技术研究仓库 |
@@ -26,6 +27,21 @@
 ### 各版本变更清单
 
 <details open>
+<summary><strong>v0.3.0</strong>　自动递增三段版本号并生成可折叠变更清单</summary>
+
+| 文档或文件 | 操作 | 核心内容 |
+| --- | --- | --- |
+| [项目首页](https://github.com/wyduhd/GameQualityManager/blob/4be522c990529341949d7d02f925a26dfb938668/README.md) | 更新 | 版本表逐条列出提交链接、日期、北京时间和变更主题，最新清单默认展开，历史版本按需展开。 |
+| [版本管理说明](https://github.com/wyduhd/GameQualityManager/blob/4be522c990529341949d7d02f925a26dfb938668/docs/versioning.md) | 新增 | 说明升级规则、合并提交计数、文件说明写法与漏登补录方法。 |
+| [GitHub 自动更新任务](https://github.com/wyduhd/GameQualityManager/blob/4be522c990529341949d7d02f925a26dfb938668/.github/workflows/version-history.yml) | 新增 | 主分支推送后运行测试，同步版本表和对应标签。 |
+| [版本记录生成器](https://github.com/wyduhd/GameQualityManager/blob/4be522c990529341949d7d02f925a26dfb938668/scripts/version_history.py) | 新增 | 解析提交与文件差异，按变更类型递增版本，保留可追溯的历史快照。 |
+| [历史版本说明](https://github.com/wyduhd/GameQualityManager/blob/4be522c990529341949d7d02f925a26dfb938668/scripts/version_notes.json) | 新增 | 补全仓库初始化、视觉智能体、手游 QA 三次提交的逐文件说明。 |
+| [自动化测试](https://github.com/wyduhd/GameQualityManager/blob/4be522c990529341949d7d02f925a26dfb938668/tests/test_version_history.py) | 新增 | 验证版本递增、多提交、合并、时区、删除文件、内容转义和重复执行。 |
+| [忽略规则](https://github.com/wyduhd/GameQualityManager/blob/4be522c990529341949d7d02f925a26dfb938668/.gitignore) | 更新 | 排除本地 Python 测试缓存。 |
+
+</details>
+
+<details>
 <summary><strong>v0.2.0</strong>　AI 辅助手游测试方法、三个 MVP 与 modl.ai</summary>
 
 | 文档或文件 | 操作 | 核心内容 |
